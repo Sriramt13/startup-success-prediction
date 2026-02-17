@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Prediction Result</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container">
+   <h2>Prediction Result</h2>
+
+<hr style="margin:20px 0; border:0; border-top:1px solid #ddd;">
+
+<p style="text-align:center; color:#666;">
+    Based on the provided startup characteristics
+</p>
+
+<div class="result {% if 'SUCCESSFUL' in prediction %}success{% else %}fail{% endif %}">
+    <strong>{{ prediction }}</strong>
+</div>
+
+<a href="/" class="back-link">← Try another prediction</a>
+
+</div>
+
+</body>
+</html>
